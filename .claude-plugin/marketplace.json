@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "reyemtech",
+  "owner": {
+    "name": "ReyemTech"
+  },
+  "metadata": {
+    "description": "Reviewed agent plugins maintained by ReyemTech"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "ref": "522986dabe61efd8bee711a6ffe30df679cf6195"
+      },
+      "description": "Agent skills framework and development methodology with structured brainstorming, planning, implementation, and review workflows."
+    }
+  ]
+}
